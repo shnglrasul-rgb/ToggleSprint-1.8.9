@@ -1,0 +1,1 @@
+Uses Fabric ModelLayerRegistry for Minecraft 26.3.
