@@ -1,0 +1,1 @@
+Client renderer compilation is enabled in build.gradle.
