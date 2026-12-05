@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pigeoncraft",
+  "version": "${version}",
+  "name": "PigeonCraft",
+  "description": "Adds pigeons that wander, flock and eat seeds.",
+  "authors": ["Pharos"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.pharos.pigeoncraft.PigeonCraft"],
+    "client": ["dev.pharos.pigeoncraft.client.PigeonCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.165.0"
+  }
+}
