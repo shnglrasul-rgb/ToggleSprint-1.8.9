@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "togglesprint",
+    "name": "Toggle Sprint",
+    "description": "Press a configurable key to toggle automatic sprinting.",
+    "version": "1.1.0",
+    "mcversion": "1.8.9",
+    "authorList": [],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
