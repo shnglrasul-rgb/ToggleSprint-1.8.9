@@ -1,1 +1,1 @@
-PigeonCraft build trigger. See GitHub Actions for the latest result.
+PigeonCraft 26.3 build. Includes split client source set for renderer.
