@@ -1,7 +1,7 @@
 package dev.pharos.pigeoncraft;
 
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.itemgroup.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -18,6 +18,7 @@ import net.minecraft.world.item.SpawnEggItem;
 public class PigeonCraft implements ModInitializer {
     public static final String MOD_ID = "pigeoncraft";
     public static final Identifier PIGEON_ID = Identifier.fromNamespaceAndPath(MOD_ID, "pigeon");
+    private static final Identifier PIGEON_EGG_ID = Identifier.fromNamespaceAndPath(MOD_ID, "pigeon_spawn_egg");
 
     public static final EntityType<PigeonEntity> PIGEON = Registry.register(
             BuiltInRegistries.ENTITY_TYPE,
@@ -30,8 +31,10 @@ public class PigeonCraft implements ModInitializer {
 
     public static final Item PIGEON_SPAWN_EGG = Registry.register(
             BuiltInRegistries.ITEM,
-            Identifier.fromNamespaceAndPath(MOD_ID, "pigeon_spawn_egg"),
-            new SpawnEggItem(PIGEON, new Item.Properties())
+            PIGEON_EGG_ID,
+            new SpawnEggItem(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, PIGEON_EGG_ID))
+                    .spawnEgg(PIGEON))
     );
 
     @Override
