@@ -42,6 +42,6 @@ public class PigeonEntity extends Animal {
 
     @Override
     public PigeonEntity getBreedOffspring(ServerLevel level, AgeableMob otherParent) {
-        return PigeonCraft.PIGEON.create(level);
+        return new PigeonEntity(PigeonCraft.PIGEON, level);
     }
 }
